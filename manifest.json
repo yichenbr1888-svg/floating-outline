@@ -1,0 +1,9 @@
+{
+	"id": "floating-outline",
+	"name": "Floating Outline",
+	"version": "0.1.0",
+	"minAppVersion": "1.5.0",
+	"description": "Show the note outline in a floating, draggable panel instead of the right sidebar.",
+	"author": "Junyi",
+	"isDesktopOnly": false
+}
